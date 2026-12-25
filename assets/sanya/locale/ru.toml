@@ -34,6 +34,17 @@ tools = "Инструменты"
 arcade = "Игры"
 sitemap = "Карта"
 
+[footer]
+sitemap_html = "Карта"
+
+[feeds]
+rss_title = "Саня — RSS"
+atom_title = "Саня — Atom"
+rss_short = "RSS"
+atom_short = "Atom"
+sitemap_xml = "Sitemap XML"
+robots_txt = "Robots TXT"
+
 [games.snake]
 short = "Змейка"
 title = "Змейка — кастомная аркада"

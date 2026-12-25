@@ -34,6 +34,17 @@ tools = "Tools"
 arcade = "Arcade"
 sitemap = "Map"
 
+[footer]
+sitemap_html = "Map"
+
+[feeds]
+rss_title = "Sanya — RSS"
+atom_title = "Sanya — Atom"
+rss_short = "RSS"
+atom_short = "Atom"
+sitemap_xml = "Sitemap XML"
+robots_txt = "Robots TXT"
+
 [games.snake]
 short = "Snake"
 title = "Snake — customizable arcade"
