@@ -1,1 +1,230 @@
+# Locale: RU (upload to https://c.vyx.xo.je/assets/sanya/locale/ru.toml)
 
+[site]
+name = "Саня"
+short_name = "Саня"
+brand = "Саня"
+
+[ui]
+lang_switch = "Язык интерфейса"
+theme_toggle = "Свет / Тьма"
+menu_open = "Открыть меню"
+menu_label = "Меню"
+drawer_label = "Мобильная навигация"
+drawer_title = "Навигация"
+drawer_close = "Закрыть"
+stats_label = "Показатели"
+search_placeholder = "Поиск по карточкам (/)..."
+search_label = "Поиск по карточкам"
+chip_all = "Все"
+breadcrumb_home = "Главная"
+breadcrumbs_label = "Хлебные крошки"
+sections_heading = "Разделы"
+other_sections_heading = "Другие разделы"
+sections_watermark = "SANYA"
+directory_heading = "Полный индекс ресурсов"
+
+[nav]
+home = "Главная"
+dossier = "Досье"
+chronicle = "Хроника"
+quotes = "Цитаты"
+contacts = "Контакты"
+sitemap = "Карта"
+
+[footer]
+sitemap_html = "Карта"
+
+[feeds]
+rss_title = "Саня — RSS"
+atom_title = "Саня — Atom"
+rss_short = "RSS"
+atom_short = "Atom"
+sitemap_xml = "Sitemap XML"
+robots_xml = "Robots XML"
+
+[stats]
+sections = "Разделов"
+sections_val = "5"
+notes = "Заметок"
+notes_val = "6"
+updated = "Обновление"
+updated_val = "2026-12-25"
+exp = "Стаж"
+exp_val = "9 лет"
+stacks = "Стеков"
+stacks_val = "5"
+teams = "Команд"
+teams_val = "4"
+stages = "Этапов"
+stages_val = "3"
+moves = "Переездов"
+moves_val = "3"
+quotes = "Цитат"
+quotes_val = "3"
+topics = "Тем"
+topics_val = "3"
+channels = "Каналов"
+channels_val = "2"
+pages = "Страниц"
+pages_val = "6"
+feeds = "Лент"
+feeds_val = "2"
+xml_maps = "XML-файлов"
+xml_maps_val = "2"
+
+[pages.home]
+title = "Саня — биография, досье, хроника и заметки"
+description = "Официальный хаб про Саню: досье, хронология событий, цитатник и прямые контакты."
+hero_title = "Мир Сани"
+hero_lead = "Главный кадр и кликабельные разделы."
+
+[pages.dossier]
+title = "Досье Сани — факты, навыки и сильные стороны"
+description = "Подробное досье на Саню: опыт, роли, компетенции и подход к задачам."
+hero_title = "Досье"
+hero_lead = "Ключевые компетенции, роли и факты из практики."
+
+[pages.chronicle]
+title = "Хроника Сани — этапы и вехи пути"
+description = "Хронология ключевых этапов, запусков и перемен."
+hero_title = "Хроника"
+hero_lead = "Поворотные точки и этапы развития."
+
+[pages.quotes]
+title = "Цитаты и заметки Сани"
+description = "Избранные фразы, заметки из ночных сессий и рабочие тезисы."
+hero_title = "Цитаты"
+hero_lead = "Короткие формулировки, которые закрепились на практике."
+
+[pages.contacts]
+title = "Контакты — связь с Саней"
+description = "Актуальные каналы связи и ссылки для материалов."
+hero_title = "Контакты"
+hero_lead = "Прямые каналы без лишних прослоек."
+
+[pages.sitemap]
+title = "Карта сайта — все разделы и фиды Сани"
+description = "Полный индекс страниц, лент RSS и Atom, а также технических карт сайта."
+hero_title = "Карта сайта"
+hero_lead = "Быстрый индекс всех разделов, лент и служебных файлов."
+
+[cards.home_1]
+tag = "Профиль"
+meta = "Обзор"
+title = "Кто такой Саня"
+body = "Практик с фокусом на результат, инженерный подход и честные формулировки без воды."
+
+[cards.home_2]
+tag = "Принципы"
+meta = "Правила"
+title = "Рабочий кодекс"
+body = "Сначала проверка на практике, затем выводы; минимум шума и максимум конкретики."
+
+[cards.dossier_1]
+tag = "Координаты"
+meta = "Архив"
+title = "Базовый профиль"
+body = "Системно разбирает сложные задачи и собирает рабочие решения с нуля."
+
+[cards.chronicle_1]
+tag = "Старт"
+meta = "Этап I"
+title = "Первые сборки"
+body = "Эксперименты с железом, скриптами и первыми публичными проектами."
+
+[cards.quote_1]
+tag = "Дело"
+meta = "03:14"
+title = "Про логи"
+body = "<blockquote>Если скрипт работает с первого раза — значит, ты где-то не проверил логи.</blockquote>"
+
+[cards.quote_2]
+tag = "Путь"
+meta = "Заметки"
+title = "Про маршрут"
+body = "<blockquote>Правильный маршрут всегда короче, если не спешить.</blockquote>"
+
+[cards.quote_3]
+tag = "Манифест"
+meta = "Архив"
+title = "Про базу"
+body = "<blockquote>Сначала собираем хаб, потом обрастаем лором.</blockquote>"
+
+[cards.contacts_1]
+tag = "Каналы"
+meta = "Связь"
+title = "Прямой выход"
+body = "Связь через закреплённые ссылки в профиле и архивные заметки."
+
+[[directory]]
+href = "/"
+key = "home"
+badge = "P1.0"
+desc = "Центральный хаб, герой-кадр и сетка разделов."
+
+[[directory]]
+href = "/dossier/"
+key = "dossier"
+badge = "P0.9"
+desc = "Роли, стаж, стеки и профиль."
+
+[[directory]]
+href = "/chronicle/"
+key = "chronicle"
+badge = "P0.8"
+desc = "Этапы развития и запуски."
+
+[[directory]]
+href = "/quotes/"
+key = "quotes"
+badge = "P0.8"
+desc = "Рабочие тезисы и заметки."
+
+[[directory]]
+href = "/contacts/"
+key = "contacts"
+badge = "P0.7"
+desc = "Прямые каналы связи."
+
+[[directory]]
+href = "/sitemap/"
+key = "sitemap"
+badge = "P0.6"
+desc = "Полный индекс разделов и файлов."
+
+[[directory]]
+href = "/feed.xml"
+label = "RSS 2.0 Feed"
+badge = "SYS"
+desc = "Основная синдикация записей."
+
+[[directory]]
+href = "/atom.xml"
+label = "Atom 1.0 Feed"
+badge = "SYS"
+desc = "Запасная лента в формате Atom."
+
+[[directory]]
+href = "/sitemap.xml"
+label = "Sitemap XML"
+badge = "SYS"
+desc = "Карта сайта для поисковиков."
+
+[[directory]]
+href = "/robots.xml"
+label = "Robots XML"
+badge = "SYS"
+desc = "XML-описание правил обхода."
+
+[[directory]]
+href = "/app.webmanifest"
+label = "Web Manifest"
+badge = "SYS"
+desc = "PWA-конфигурация и ярлыки."
+
+[[directory]]
+href = "/sw.js"
+label = "Service Worker"
+badge = "SYS"
+desc = "Офлайн-кэш и фоновая актуальность."

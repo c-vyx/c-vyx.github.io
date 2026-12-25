@@ -1,0 +1,230 @@
+# Locale: EN (upload to https://c.vyx.xo.je/assets/sanya/locale/en.toml)
+
+[site]
+name = "Sanya"
+short_name = "Sanya"
+brand = "Sanya"
+
+[ui]
+lang_switch = "Interface language"
+theme_toggle = "Light / Dark"
+menu_open = "Open menu"
+menu_label = "Menu"
+drawer_label = "Mobile navigation"
+drawer_title = "Navigation"
+drawer_close = "Close"
+stats_label = "Metrics"
+search_placeholder = "Search cards (/)..."
+search_label = "Search cards"
+chip_all = "All"
+breadcrumb_home = "Home"
+breadcrumbs_label = "Breadcrumbs"
+sections_heading = "Sections"
+other_sections_heading = "More sections"
+sections_watermark = "SANYA"
+directory_heading = "Full resource index"
+
+[nav]
+home = "Home"
+dossier = "Dossier"
+chronicle = "Chronicle"
+quotes = "Quotes"
+contacts = "Contacts"
+sitemap = "Map"
+
+[footer]
+sitemap_html = "Map"
+
+[feeds]
+rss_title = "Sanya — RSS"
+atom_title = "Sanya — Atom"
+rss_short = "RSS"
+atom_short = "Atom"
+sitemap_xml = "Sitemap XML"
+robots_xml = "Robots XML"
+
+[stats]
+sections = "Sections"
+sections_val = "5"
+notes = "Notes"
+notes_val = "6"
+updated = "Updated"
+updated_val = "2026-12-25"
+exp = "Experience"
+exp_val = "9 yrs"
+stacks = "Stacks"
+stacks_val = "5"
+teams = "Teams"
+teams_val = "4"
+stages = "Stages"
+stages_val = "3"
+moves = "Shifts"
+moves_val = "3"
+quotes = "Quotes"
+quotes_val = "3"
+topics = "Topics"
+topics_val = "3"
+channels = "Channels"
+channels_val = "2"
+pages = "Pages"
+pages_val = "6"
+feeds = "Feeds"
+feeds_val = "2"
+xml_maps = "XML Maps"
+xml_maps_val = "2"
+
+[pages.home]
+title = "Sanya — bio, dossier, chronicle and notes"
+description = "Official hub for Sanya: dossier, timeline, quotes and direct links."
+hero_title = "Sanya World"
+hero_lead = "Hero frame and interactive section tiles."
+
+[pages.dossier]
+title = "Sanya Dossier — facts, skills and strengths"
+description = "Detailed dossier on Sanya: roles, experience, stacks and workflow."
+hero_title = "Dossier"
+hero_lead = "Core competencies, roles and field facts."
+
+[pages.chronicle]
+title = "Sanya Chronicle — milestones and eras"
+description = "Timeline of key phases, releases and pivots."
+hero_title = "Chronicle"
+hero_lead = "Turning points and stages of growth."
+
+[pages.quotes]
+title = "Quotes and notes by Sanya"
+description = "Selected lines, late-night notes and working theses."
+hero_title = "Quotes"
+hero_lead = "Short formulations forged in practice."
+
+[pages.contacts]
+title = "Contacts — reach Sanya"
+description = "Direct channels and links for submissions."
+hero_title = "Contacts"
+hero_lead = "Direct channels with zero middlemen."
+
+[pages.sitemap]
+title = "Sitemap — all sections and feeds of Sanya"
+description = "Complete index of pages, RSS/Atom feeds and XML maps."
+hero_title = "Sitemap"
+hero_lead = "Fast index of every section, feed and system file."
+
+[cards.home_1]
+tag = "Profile"
+meta = "Overview"
+title = "Who is Sanya"
+body = "Practitioner focused on outcomes, engineering rigor and straight talk."
+
+[cards.home_2]
+tag = "Principles"
+meta = "Rules"
+title = "Field code"
+body = "Verify in practice first, conclude second; minimal noise, maximum signal."
+
+[cards.dossier_1]
+tag = "Coords"
+meta = "Archive"
+title = "Base profile"
+body = "Breaks down complex problems systematically and ships working builds from scratch."
+
+[cards.chronicle_1]
+tag = "Origin"
+meta = "Stage I"
+title = "First builds"
+body = "Hardware experiments, scripts and early public projects."
+
+[cards.quote_1]
+tag = "Work"
+meta = "03:14"
+title = "On logs"
+body = "<blockquote>If a script works on the first run, you skipped checking the logs.</blockquote>"
+
+[cards.quote_2]
+tag = "Path"
+meta = "Notes"
+title = "On routing"
+body = "<blockquote>The right route is always shorter when you do not rush.</blockquote>"
+
+[cards.quote_3]
+tag = "Manifesto"
+meta = "Archive"
+title = "On base"
+body = "<blockquote>Build the hub first, then grow the lore.</blockquote>"
+
+[cards.contacts_1]
+tag = "Comms"
+meta = "Direct"
+title = "Direct line"
+body = "Reach out via pinned profile links and archive notes."
+
+[[directory]]
+href = "/"
+key = "home"
+badge = "P1.0"
+desc = "Central hub, hero frame and section grid."
+
+[[directory]]
+href = "/dossier/"
+key = "dossier"
+badge = "P0.9"
+desc = "Roles, experience, stacks and profile."
+
+[[directory]]
+href = "/chronicle/"
+key = "chronicle"
+badge = "P0.8"
+desc = "Growth stages and launches."
+
+[[directory]]
+href = "/quotes/"
+key = "quotes"
+badge = "P0.8"
+desc = "Working theses and notes."
+
+[[directory]]
+href = "/contacts/"
+key = "contacts"
+badge = "P0.7"
+desc = "Direct communication channels."
+
+[[directory]]
+href = "/sitemap/"
+key = "sitemap"
+badge = "P0.6"
+desc = "Full index of sections and files."
+
+[[directory]]
+href = "/feed.xml"
+label = "RSS 2.0 Feed"
+badge = "SYS"
+desc = "Primary content syndication."
+
+[[directory]]
+href = "/atom.xml"
+label = "Atom 1.0 Feed"
+badge = "SYS"
+desc = "Fallback feed in Atom format."
+
+[[directory]]
+href = "/sitemap.xml"
+label = "Sitemap XML"
+badge = "SYS"
+desc = "Crawler sitemap."
+
+[[directory]]
+href = "/robots.xml"
+label = "Robots XML"
+badge = "SYS"
+desc = "XML crawler directives."
+
+[[directory]]
+href = "/app.webmanifest"
+label = "Web Manifest"
+badge = "SYS"
+desc = "PWA configuration and shortcuts."
+
+[[directory]]
+href = "/sw.js"
+label = "Service Worker"
+badge = "SYS"
+desc = "Offline cache and freshness."
